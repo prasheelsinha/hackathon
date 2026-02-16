@@ -1,0 +1,73 @@
+{
+  "timestamp": "139904695914376272",
+  "model": "openai/qwen2.5vl:3b",
+  "kwargs": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Open a text editor"
+      },
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "Taking a screenshot to see the current computer screen."
+          }
+        ]
+      },
+      {
+        "type": "computer_call",
+        "call_id": "call_0",
+        "action": {
+          "type": "click",
+          "button": "left",
+          "x": 589,
+          "y": 564
+        },
+        "status": "completed"
+      },
+      {
+        "type": "computer_call_output",
+        "call_id": "call_0",
+        "acknowledged_safety_checks": [],
+        "output": {
+          "type": "input_image",
+          "image_url": "[omitted]"
+        }
+      }
+    ],
+    "model": "openai/qwen2.5vl:3b",
+    "tools": [
+      {
+        "type": "computer",
+        "computer": "<computer:Computer>"
+      }
+    ],
+    "stream": false,
+    "computer_handler": "<computer:cuaComputerHandler>",
+    "max_retries": 3,
+    "use_prompt_caching": true
+  },
+  "response": {
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "I opened the text editor on your desktop. Let me know if you need any assistance with the editor or if you\u2019d like me to perform any specific action you need help with."
+          }
+        ]
+      }
+    ],
+    "usage": {
+      "input_tokens": 1617,
+      "output_tokens": 37,
+      "total_tokens": 1654
+    }
+  },
+  "created_at": "139904695914376273"
+}

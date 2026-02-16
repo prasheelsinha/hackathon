@@ -1,0 +1,16 @@
+{
+  "trajectory_id": "2026-02-15_qwen25vl_222402_b2d5",
+  "created_at": "139904672428073972",
+  "status": "running",
+  "kwargs": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Open a text editor"
+      }
+    ],
+    "stream": false,
+    "model": "openai/qwen2.5vl",
+    "agent_loop": "GenericVlmConfig"
+  }
+}

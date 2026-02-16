@@ -1,0 +1,54 @@
+{
+  "timestamp": "139904694905688165",
+  "model": "openai/qwen2.5vl:3b",
+  "kwargs": {
+    "messages": [
+      {
+        "role": "user",
+        "content": "Open a text editor"
+      }
+    ],
+    "model": "openai/qwen2.5vl:3b",
+    "tools": [
+      {
+        "type": "computer",
+        "computer": "<computer:Computer>"
+      }
+    ],
+    "stream": false,
+    "computer_handler": "<computer:cuaComputerHandler>",
+    "max_retries": 3,
+    "use_prompt_caching": true
+  },
+  "response": {
+    "output": [
+      {
+        "type": "message",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "Taking a screenshot to see the current computer screen."
+          }
+        ]
+      },
+      {
+        "type": "computer_call",
+        "call_id": "call_0",
+        "action": {
+          "type": "click",
+          "button": "left",
+          "x": 589,
+          "y": 564
+        },
+        "status": "completed"
+      }
+    ],
+    "usage": {
+      "input_tokens": 1601,
+      "output_tokens": 144,
+      "total_tokens": 1745
+    }
+  },
+  "created_at": "139904694905688166"
+}
